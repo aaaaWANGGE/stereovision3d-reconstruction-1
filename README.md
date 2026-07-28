@@ -4,7 +4,14 @@
 
 **最终结果：真值 11.428 L，估计 11.309 L，相对误差 1.045%**
 
-![Height Field & Result](output/github_assets/04_height_field_result.png)
+<p align="center">
+  <img src="output/spot_project_hero.png" width="700" alt="Spot Project Hero">
+</p>
+
+<p align="center">
+  <img src="output/github_assets/demo_pointcloud_rotate.gif" width="360" alt="Point Cloud Rotation">
+  <img src="output/github_assets/demo_pipeline.gif" width="360" alt="Pipeline Animation">
+</p>
 
 ---
 
@@ -44,10 +51,25 @@ StereoSGBM → 视差/深度 → 相机投影 → 四视角世界坐标融合
 
 ### 主要图片证据
 
-![Stereo Depth](output/github_assets/02_stereo_depth_combo.png)
-![Four-View Fusion](output/github_assets/03_four_view_fusion.png)
-![Camera Coordinate](output/github_assets/05_camera_coordinate.png)
-![Failure Analysis](output/github_assets/06_failure_fix_comparison.png)
+<p align="center">
+  <img src="output/github_assets/04_height_field_result.png" width="700" alt="Height Field & Result">
+</p>
+
+<p align="center">
+  <img src="output/github_assets/02_stereo_depth_combo.png" width="700" alt="Stereo Depth Combo">
+</p>
+
+<p align="center">
+  <img src="output/github_assets/03_four_view_fusion.png" width="700" alt="Four-View Fusion">
+</p>
+
+<p align="center">
+  <img src="output/github_assets/05_camera_coordinate.png" width="700" alt="Camera Coordinate">
+</p>
+
+<p align="center">
+  <img src="output/github_assets/06_failure_fix_comparison.png" width="700" alt="Failure Fix Comparison">
+</p>
 
 ---
 
