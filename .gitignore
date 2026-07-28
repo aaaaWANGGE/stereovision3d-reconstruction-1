@@ -1,0 +1,39 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary build/render artifacts
+tmp/
+*.log
+
+# Large binary outputs (regenerate from scripts)
+output/**/*.npy
+output/**/*.bin
+output/**/*.ply
+
+# Keep the multiview PNG evidence but exclude heavy data
+output/multiview/view_*/*
+!output/multiview/view_*/*.png
+
+# Old experiment directories (superseded)
+output/box_multiview_baseline/
+output/baseline_plain/
+
+# Keep curated assets, reports, and PDF
+!output/github_assets/
+!output/github_assets/*
+!output/pdf/
+!output/pdf/*.pdf
+!output/*.json
+!output/*.png
+
+# PowerPoint lock files
+~$*.pptx

@@ -1,0 +1,8 @@
+numpy>=2.5
+opencv-python>=5.0
+open3d>=0.19
+matplotlib>=3.11
+scipy>=1.18
+scikit-image>=0.26
+pillow>=12.0
+python-pptx>=1.0
