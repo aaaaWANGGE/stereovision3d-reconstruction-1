@@ -1,0 +1,29 @@
+{
+  "plain_box": {
+    "whole_image_valid_percent": 59.01627604166667,
+    "box_roi_valid_percent": 71.60470085470085,
+    "top_surface_valid_percent": 18.73123123123123
+  },
+  "textured_box": {
+    "whole_image_valid_percent": 62.730794270833336,
+    "box_roi_valid_percent": 96.10897435897436,
+    "top_surface_valid_percent": 94.33183183183183
+  },
+  "improvement_percentage_points": {
+    "whole_image_valid_percent": 3.7145182291666643,
+    "box_roi_valid_percent": 24.504273504273513,
+    "top_surface_valid_percent": 75.6006006006006
+  },
+  "box_roi_xyxy": [
+    250,
+    150,
+    490,
+    345
+  ],
+  "top_surface_roi_xyxy": [
+    260,
+    158,
+    445,
+    230
+  ]
+}

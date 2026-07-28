@@ -1,0 +1,119 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+
+WorldInfo {
+  basicTimeStep 32
+}
+Viewpoint {
+  orientation 0.338 0.916 0.216 2.05
+  position 2.8 2.0 3.6
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 4 5
+}
+
+# A rotated, connected two-level step object:
+# base  0.4 * 0.3 * 0.1  = 0.0120 m^3
+# upper 0.2 * 0.15 * 0.15 = 0.0045 m^3
+# total                    = 0.0165 m^3 = 16.5 L
+Solid {
+  translation 1.0 0 0.05
+  rotation 0 0 1 0.349066
+  name "irregular_base"
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [ "../textures/box_texture.png" ]
+        }
+        roughness 0.55
+      }
+      geometry Box {
+        size 0.4 0.3 0.1
+      }
+    }
+  ]
+  boundingObject Box {
+    size 0.4 0.3 0.1
+  }
+}
+Solid {
+  translation 0.93168 -0.10468 0.175
+  rotation 0 0 1 0.349066
+  name "irregular_upper_step"
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [ "../textures/box_texture.png" ]
+        }
+        roughness 0.55
+      }
+      geometry Box {
+        size 0.2 0.15 0.15
+      }
+    }
+  ]
+  boundingObject Box {
+    size 0.2 0.15 0.15
+  }
+}
+
+Robot {
+  translation 0 0 0.55
+  name "fixed_stereo_rig"
+  controller "multiview_capture"
+  supervisor TRUE
+  customData "{\"object_name\":\"two_level_step\",\"true_volume_m3\":0.0165}"
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.08 0.12 0.18
+        roughness 0.4
+      }
+      geometry Box {
+        size 0.08 0.22 0.08
+      }
+    }
+    Camera {
+      translation 0 0.05 0
+      rotation 0 1 0 0.43
+      name "left_camera"
+      fieldOfView 1.0472
+      width 640
+      height 480
+      near 0.05
+      far 10
+    }
+    Camera {
+      translation 0 -0.05 0
+      rotation 0 1 0 0.43
+      name "right_camera"
+      fieldOfView 1.0472
+      width 640
+      height 480
+      near 0.05
+      far 10
+    }
+    RangeFinder {
+      translation 0 0.05 0
+      rotation 0 1 0 0.43
+      name "ground_truth_depth"
+      fieldOfView 1.0472
+      width 640
+      height 480
+      minRange 0.05
+      maxRange 10
+    }
+  ]
+  boundingObject Box {
+    size 0.08 0.22 0.08
+  }
+}

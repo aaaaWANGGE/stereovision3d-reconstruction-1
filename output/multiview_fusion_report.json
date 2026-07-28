@@ -1,0 +1,88 @@
+{
+  "capture_platform": "Boston Dynamics Spot (Webots)",
+  "minimum_scene_depth_m": 0.55,
+  "views": [
+    {
+      "name": "front",
+      "valid_disparity_percent": 64.65950520833333,
+      "world_points": 65951
+    },
+    {
+      "name": "right",
+      "valid_disparity_percent": 75.36295572916667,
+      "world_points": 63099
+    },
+    {
+      "name": "back",
+      "valid_disparity_percent": 80.89908854166666,
+      "world_points": 62496
+    },
+    {
+      "name": "left",
+      "valid_disparity_percent": 79.33430989583333,
+      "world_points": 66744
+    }
+  ],
+  "consistency_filter": {
+    "threshold_m": 0.006,
+    "minimum_supporting_views": 2,
+    "applied_to_output_object": false,
+    "strategy_reason": "preserve sparse tapered soil boundary",
+    "unfiltered_fused_points": 182084,
+    "object_points_before": 11029,
+    "consistent_candidate_points": 8436,
+    "object_points_after": 11029,
+    "object_retained_percent": 100.0,
+    "object_support_histogram": {
+      "1": 2386,
+      "2": 4688,
+      "3": 3550,
+      "4": 405
+    }
+  },
+  "fused_points": 182084,
+  "ground_plane": [
+    -0.0006621488507323406,
+    -5.3059685490387247e-05,
+    0.9999997793717603,
+    0.0007313625421752468
+  ],
+  "ground_height_m": -0.0007313627035345126,
+  "ground_distance_threshold_m": 0.008,
+  "selected_cluster": {
+    "label": 1,
+    "points": 14905,
+    "centroid": [
+      0.9076957271230831,
+      0.09288479040727732,
+      0.05133635584083969
+    ],
+    "height_98": 0.1742799347222954,
+    "span": [
+      0.6432649253314283,
+      0.5477059911161511,
+      0.20496265557338605
+    ],
+    "horizontal_aspect_ratio": 1.174471223184068
+  },
+  "object_name": "soil_pile",
+  "raw_obb": {
+    "dimensions_m": [
+      0.5928492274445196,
+      0.48938595543932994,
+      0.17725489787564191
+    ],
+    "volume_liters": 51.42733320425578,
+    "relative_error_percent": 350.0063622225191
+  },
+  "trimmed_obb": {
+    "dimensions_m": [
+      0.531667764128571,
+      0.41432736225961675,
+      0.17423587094337306
+    ],
+    "volume_liters": 38.38146211528574,
+    "relative_error_percent": 235.8506278107352
+  },
+  "true_volume_liters": 11.42813469353262
+}

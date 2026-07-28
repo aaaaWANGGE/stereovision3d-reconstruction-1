@@ -1,0 +1,139 @@
+{
+  "capture_platform": "Boston Dynamics Spot (Webots)",
+  "pose_source": "Webots Supervisor exact camera transform",
+  "views": [
+    {
+      "name": "front",
+      "view_index": 0,
+      "baseline_m": 0.1,
+      "image_width_px": 640,
+      "image_height_px": 480,
+      "horizontal_fov_rad": 1.0472,
+      "focal_length_px": 554.254691191187,
+      "camera_position_world_m": [
+        -0.1053603476731693,
+        0.05179515303833291,
+        0.8874590711049959
+      ],
+      "camera_rotation_world_from_local": [
+        0.8380300076816314,
+        -0.0021270847066210967,
+        0.5456199975585351,
+        0.0018604804957205489,
+        0.9999977275566193,
+        0.0010409101414219854,
+        -0.5456209717720261,
+        0.00014280142972099372,
+        0.838032060705497
+      ],
+      "spot_position_command_m": [
+        -0.71,
+        0.0,
+        0.624
+      ],
+      "spot_yaw_command_rad": 0.0
+    },
+    {
+      "name": "right",
+      "view_index": 1,
+      "baseline_m": 0.1,
+      "image_width_px": 640,
+      "image_height_px": 480,
+      "horizontal_fov_rad": 1.0472,
+      "focal_length_px": 554.254691191187,
+      "camera_position_world_m": [
+        0.9071588548546489,
+        -0.9529669798873701,
+        0.8881320822391544
+      ],
+      "camera_rotation_world_from_local": [
+        -0.00018952486985637784,
+        -0.9999996529017454,
+        -0.0008113425371374383,
+        0.8379265262082991,
+        -0.0006016248593957024,
+        0.5457827175021406,
+        -0.5457830161857516,
+        -0.0005764060352040912,
+        0.8379263493883375
+      ],
+      "spot_position_command_m": [
+        0.97,
+        -1.56,
+        0.624
+      ],
+      "spot_yaw_command_rad": 1.5707963267948966
+    },
+    {
+      "name": "back",
+      "view_index": 2,
+      "baseline_m": 0.1,
+      "image_width_px": 640,
+      "image_height_px": 480,
+      "horizontal_fov_rad": 1.0472,
+      "focal_length_px": 554.254691191187,
+      "camera_position_world_m": [
+        1.9031245229257112,
+        0.048144412103022075,
+        0.8882641361470407
+      ],
+      "camera_rotation_world_from_local": [
+        -0.8380020431100511,
+        3.019783317173535e-05,
+        -0.5456670915782541,
+        0.0002666706834222847,
+        -0.9999998563877729,
+        -0.0004648775971567027,
+        -0.5456670272520843,
+        -0.0005350817924456319,
+        0.8380019147098348
+      ],
+      "spot_position_command_m": [
+        2.51,
+        0.11,
+        0.624
+      ],
+      "spot_yaw_command_rad": 3.141592653589793
+    },
+    {
+      "name": "left",
+      "view_index": 3,
+      "baseline_m": 0.1,
+      "image_width_px": 640,
+      "image_height_px": 480,
+      "horizontal_fov_rad": 1.0472,
+      "focal_length_px": 554.254691191187,
+      "camera_position_world_m": [
+        0.9017783294352306,
+        1.0531168544758536,
+        0.8882537481853706
+      ],
+      "camera_rotation_world_from_local": [
+        -0.0003447680469938902,
+        0.9999998248106213,
+        0.00048115872723625286,
+        -0.8380008017216981,
+        -2.6362503731336424e-05,
+        -0.5456689982203585,
+        -0.5456688899403968,
+        -0.0005913406340008477,
+        0.8380006640018073
+      ],
+      "spot_position_command_m": [
+        0.84,
+        1.66,
+        0.624
+      ],
+      "spot_yaw_command_rad": -1.5707963267948966
+    }
+  ],
+  "object_name": "soil_pile",
+  "true_volume_m3": 0.01142813469353262,
+  "height_grid": {
+    "nx": 51,
+    "ny": 41,
+    "dx_m": 0.012,
+    "dy_m": 0.012,
+    "max_height_m": 0.18605656031493922
+  }
+}

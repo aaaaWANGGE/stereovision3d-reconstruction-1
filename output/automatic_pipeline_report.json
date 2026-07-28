@@ -1,0 +1,125 @@
+{
+  "ransac": {
+    "plane_model": [
+      0.001209792013295992,
+      -0.00015326049477610377,
+      0.9999992564569763,
+      -0.0005469568565391008
+    ],
+    "ground_height_m": 0.0005469572632253582,
+    "ground_points": 32445,
+    "non_ground_points": 15234,
+    "distance_threshold_m": 0.008,
+    "iterations": 1500
+  },
+  "dbscan": {
+    "eps_m": 0.025,
+    "min_points": 18,
+    "candidate_clusters": [
+      {
+        "label": 0,
+        "points": 7692,
+        "centroid": [
+          2.001649879130177,
+          -0.11446316144496109,
+          0.05877559952154344
+        ],
+        "height_98": 0.10851400207015899,
+        "distance_from_origin_m": 2.005781300403647,
+        "salience_score": 4.720926880889665
+      },
+      {
+        "label": 1,
+        "points": 7173,
+        "centroid": [
+          0.9215748003904131,
+          0.009307010083985918,
+          0.14876342129071404
+        ],
+        "height_98": 0.20157638274548345,
+        "distance_from_origin_m": 0.933550903092837,
+        "salience_score": 18.23778297901994
+      }
+    ],
+    "selected_cluster": {
+      "label": 1,
+      "points": 7173,
+      "centroid": [
+        0.9215748003904131,
+        0.009307010083985918,
+        0.14876342129071404
+      ],
+      "height_98": 0.20157638274548345,
+      "distance_from_origin_m": 0.933550903092837,
+      "salience_score": 18.23778297901994
+    },
+    "filtered_box_points": 6881
+  },
+  "obb_comparison": {
+    "raw_minimal_obb": {
+      "sorted_extents_m": [
+        0.44852183001859947,
+        0.33046745060902427,
+        0.19963319806455784
+      ],
+      "volume_liters": 29.590005074531323,
+      "relative_error_percent": 23.291687810547185
+    },
+    "percentile_trimmed_obb": {
+      "percentile_range": [
+        1.0,
+        99.0
+      ],
+      "sorted_extents_m": [
+        0.4095671656383154,
+        0.30543530858633183,
+        0.19036699086004272
+      ],
+      "volume_liters": 23.814201177523202,
+      "relative_error_percent": 0.7741617603199974
+    },
+    "top_plane_fitted_obb": {
+      "top_plane_model": [
+        -0.001657783750925539,
+        0.002721824963364589,
+        0.9999949216980575,
+        -0.19741197484449188
+      ],
+      "top_plane_points": 3345,
+      "center_m": [
+        0.9937838245895473,
+        -4.889858949735926e-05,
+        0.09897996731521184
+      ],
+      "rotation_matrix": [
+        [
+          -0.9377271367037194,
+          0.3473726238598307,
+          0.0
+        ],
+        [
+          -0.34737273509796907,
+          -0.9377271779108978,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sorted_extents_m": [
+        0.39004763154166466,
+        0.2971172560761678,
+        0.19686602010397297
+      ],
+      "volume_liters": 22.81477984412152,
+      "relative_error_percent": 4.938417316160337
+    },
+    "recommended_method": "percentile_trimmed_obb",
+    "estimated_volume_m3": 0.0238142011775232,
+    "estimated_volume_liters": 23.814201177523202,
+    "true_volume_liters": 24.0,
+    "relative_error_percent": 0.7741617603199974
+  }
+}

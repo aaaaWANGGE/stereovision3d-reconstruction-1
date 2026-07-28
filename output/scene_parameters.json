@@ -1,0 +1,20 @@
+{
+  "baseline_m": 0.1,
+  "box_size_m": [
+    0.4,
+    0.3,
+    0.2
+  ],
+  "true_volume_m3": 0.024,
+  "image_width_px": 640,
+  "image_height_px": 480,
+  "horizontal_fov_rad": 1.0472,
+  "focal_length_px": 554.254691191187,
+  "camera_position_world_m": [
+    0.0,
+    0.05,
+    0.55
+  ],
+  "camera_pitch_rad": 0.43,
+  "ground_truth_depth_dtype": "float32"
+}

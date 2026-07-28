@@ -1,0 +1,22 @@
+{
+  "depth_evaluation": {
+    "evaluated_pixels": 192741,
+    "mae_m": 0.0067307185381650925,
+    "rmse_m": 0.03258264437317848,
+    "median_absolute_error_m": 0.002734661102294922,
+    "mean_relative_error_percent": 0.5012245774269104
+  },
+  "volume_estimation": {
+    "estimated_dimensions_m": [
+      0.40161657333374023,
+      0.3933688861131668,
+      0.20169109106063843
+    ],
+    "estimated_volume_m3": 0.031863857243239,
+    "estimated_volume_liters": 31.863857243239,
+    "true_volume_m3": 0.024,
+    "true_volume_liters": 24.0,
+    "absolute_relative_error_percent": 32.76607184682916,
+    "box_point_count": 32279
+  }
+}

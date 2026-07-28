@@ -1,0 +1,15 @@
+{
+  "object_name": "soil_pile",
+  "voxel_size_m": 0.005,
+  "height_consensus_quantile": 0.5,
+  "occupied_voxels": 90470,
+  "voxel_volume_liters": 11.308750000000002,
+  "voxel_relative_error_percent": 1.0446559892243876,
+  "mesh_vertices": 20705,
+  "mesh_triangles": 41408,
+  "mesh_repaired_intersecting_triangles": 0,
+  "mesh_is_watertight": false,
+  "mesh_volume_liters": 11.308749999999993,
+  "mesh_relative_error_percent": 1.0446559892244638,
+  "true_volume_liters": 11.42813469353262
+}
